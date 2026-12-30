@@ -47,14 +47,14 @@
   - "Toda realidad está para sentir"
   - Inmortalidad objetiva → futuro que debe ser actual (p. 50), y lo que perece sigue como componente de otras entidades "otras inmediateces vivas del devenir" (p. 43)
 - Fluir (p. 50)
-  - Concrescencia → algo se vuelve individual. ¿Territorialización?
+  - Concrescencia → algo se vuelve individual. (satisfacción o culminación de la *concrescencia*) ¿Territorialización?
 
-  > Quizás se podría indagar los procesos de individuación y actualización en Deleuze. Territorialización, en Deleuze, tiene que ver con una descripción de la relación con un Medio
+  > Quizás se podría indagar los procesos de individuación y actualización en Deleuze. Territorialización, en Deleuze, tiene que ver con una descripción de la relación con un Medio.
 
   - Transición (cambio en el tiempo)
     - "Perpetuo perecer" (Locke)
     - Potencia del pasado en presente
-    - Aristóteles: destrucción y <u>generación</u> (satisfacción o culminación de la *concrescencia*)
+    - Aristóteles: destrucción y <u>generación</u> 
 - Sujeto → superyecto
   - "Incorpora en su naturaleza todo lo aportado por las prehensiones" (p. 50)
 - Wh es atomista → muchos niveles de <u>composición</u> (sociedades)
@@ -85,6 +85,15 @@
 
 ## En mis palabras
 
+Este ensayo es bien general sobre la cosmología de Whitehead. Narra los principales contrincantes y guías de su pensamiento, y lo instala como un pensador a contracorriente. Su asunto es, finalmente, romper la noción de que lo fundamental son sujetos, objetos estáticos, sino que son los procesos y relaciones. Sus rivales principales son el materialismo científico (fisicalismo, o fisicismo en esta traducción), el positivismo y el dualismo.
+
+Define, vagamente, conceptos como *concrescencia* y *transición*, donde el primero tiene que ver con el proceso en que algo llega a ser un existente concreto e individual a partir de sus prehensiones, y el segundo con el paso del tiempo desde "el perpetuo perecer" del pasado en el presente y el potencial de este pasado en el presente. La idea más particular de Whitehead, cercana a Leibniz, es que también lo inerte «siente» de alguna manera, aunque sin consciencia. 
+
+También se menciona el contexto de producción de la obra, y de las sucesivas traducciones. El día que haga un ensayo o una presentación para contextualizar a Whitehead, hará bien partir desde acá.
 
 ## Dudas abiertas
+
+¿Hay una conversación posible entre territorialización deleuziana y la concrescencia? ¿o hay otros conceptos mejores? -> Revisar el capítulo del pliegue dedicado a Whitehead
+
+Si todo siente, ¿cómo Whitehead no es panpsiquista?
 

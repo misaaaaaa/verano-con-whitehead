@@ -6,6 +6,25 @@ Las páginas remiten a la edición en español que estoy leyendo. Los nombres de
 
 - [Glosario](../glosario.md)
 
+## Edición citada
+
+```bibtex
+@book{whitehead_proceso_realidad,
+  author       = {Whitehead, Alfred North},
+  title        = {Proceso y realidad},
+  subtitle     = {Un ensayo de cosmología},
+  edition      = {2},
+  translator   = {Candel, Miguel},
+  introduction = {Candel, Miguel},
+  publisher    = {Atalanta},
+  year         = {2025},
+  address      = {Vilaür, Girona},
+  isbn         = {978-84-122130-2-7},
+  language     = {spanish},
+  note         = {Traducción de \emph{Process and Reality}, The Free Press, 1978}
+}
+```
+
 ## Preliminares
 
 - [Introducción](0-preliminares/01-introduccion.md) · p. 37
